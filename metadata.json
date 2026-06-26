@@ -1,0 +1,6 @@
+{
+  "name": "Apex Enterprise Construction",
+  "description": "Enterprise-grade construction company platform featuring a premium corporate interface, comprehensive project portfolio, services catalog, career portal, interactive quotation engine, and secure administrative control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
